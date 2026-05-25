@@ -1,0 +1,45 @@
+.container{
+	border: 2px solid black;
+	padding: 5px;
+}
+.header{
+	border: 2px solid green;
+	padding: 5px;
+}
+.main{
+	margin-top: 4px;
+	overflow: auto;
+}
+.left-side{
+	width: 28%;
+}
+.right-side{
+	width: 66%;
+}
+.main, .left-side, .right-side{
+	border: 2px solid blue;
+	padding: 5px;
+}
+.left-side, .right-side{
+	margin: 4px;
+	float: left;
+	height: 200px	;
+}
+.footer{
+	border: 2px solid red;
+	padding: 5px;
+	margin-top: 4px;
+}
+.r-main{
+	border: 2px solid pink;
+	padding: 5px;
+	overflow: auto;
+}
+.r-left-side, .r-right-side{
+	border: 2px solid green;
+	padding: 5px;
+	width: 45%;
+	float: left;
+	height: 160px;
+	margin: 4px;
+}
